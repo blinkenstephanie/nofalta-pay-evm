@@ -14,7 +14,7 @@ All grant deliverables are included in this repository under `grant-kit/` and mi
 
 | Deliverable | Direct URL |
 | --- | --- |
-| **Walkthrough Demo Video (1080p, 1m 55s)** | https://github.com/blinkenstephanie/nofalta-pay-evm/releases/download/v1.0.0-grant-kit/NoFalta-Pay-Demo.mp4 |
+| **Walkthrough Demo Video (1080p, 1m 59s)** | https://github.com/blinkenstephanie/nofalta-pay-evm/releases/download/v1.0.0-grant-kit/NoFalta-Pay-Demo.mp4 |
 | **Video Transcript (PDF)** | https://github.com/blinkenstephanie/nofalta-pay-evm/releases/download/v1.0.0-grant-kit/NoFalta-Pay-Demo-Transcript.pdf |
 | **Video Transcript (Markdown)** | https://github.com/blinkenstephanie/nofalta-pay-evm/blob/main/grant-kit/NoFalta-Pay-Demo-Transcript.md |
 | **Executive Pitch Deck (8-Slide PDF)** | https://github.com/blinkenstephanie/nofalta-pay-evm/releases/download/v1.0.0-grant-kit/NoFalta-Pay-Pitch-Deck.pdf |

@@ -2,7 +2,8 @@
 
 - **Project:** NoFalta Pay (Crypto POS Checkout & Supplier-Funded Cashback on Circle Arc & USDC)
 - **Grant Program:** Circle Developer Grants — Cohort 2 ($18,000 USDC / 10 weeks)
-- **Video File:** `grant-kit/NoFalta-Pay-Demo.mp4` (1920×1080 HD, Duration: 01:55)
+- **Video File:** `grant-kit/NoFalta-Pay-Demo.mp4` (1920×1080 HD, Duration: 01:59)
+- **Narration:** Conversational founder walkthrough (revised Dec 23, 2026)
 - **Live Product:** https://nofalta.com
 - **Live Prototype:** https://nofalta.com/cryptopay
 - **Public Repository:** https://github.com/blinkenstephanie/nofalta-pay-evm
@@ -12,30 +13,30 @@
 
 ## Word-for-Word Timestamped Narration
 
-### [00:00 – 00:19] 01 / 06 • INTRO — NoFalta Pay: Crypto POS Checkout & Supplier Cashback on Circle Arc
+### [00:00 – 00:26] 01 / 06 • Intro & the POS problem
 
-> Hi Circle Grants team. I am presenting NoFalta Pay, an additive USDC point-of-sale checkout and supplier-funded cashback rail built for Circle Arc. Legacy hospitality terminals like Agora, Vendus, Square, and Glop have zero native stablecoin checkout, and venue owners refuse to replace certified cash registers.
+> Hey, Circle team. I'm Paulo, and this is NoFalta Pay. It's a USDC checkout that sits right next to the cash register, with cashback that a supplier pays for. We built it for Circle Arc. Most bars and cafés in Spain and Portugal run on older POS systems, like Agora, Vendus, Square, and Glop. None of them take stablecoins natively. And honestly, owners aren't going to rip out a certified register just to try crypto.
 
-### [00:19 – 00:36] 02 / 06 • THE WEDGE — Live Product at nofalta.com — Reading Real POS SKU Inventory
+### [00:26 – 00:45] 02 / 06 • The wedge: live product at nofalta.com
 
-> NoFalta solves distribution with an additive wedge already live at nofalta.com. Without changing the merchant's POS, NoFalta ingests daily XML and CSV inventory exports to detect low-stock items and flag overstocked SKUs that need immediate counter sell-through.
+> So we came in through something they already use. NoFalta is live at nofalta.com. It reads the daily inventory exports those POS systems already produce, as XML or CSV. Then it flags what's about to run out, and what's sitting there overstocked and needs to sell through at the counter. No new hardware, and no migration.
 
-### [00:36 – 00:54] 03 / 06 • LIVE PROTOTYPE — Live Crypto POS Prototype at nofalta.com/cryptopay
+### [00:45 – 01:01] 03 / 06 • Live prototype at nofalta.com/cryptopay
 
-> Here is our working crypto POS prototype live at nofalta.com/cryptopay. A venue imports its POS inventory, selects whether incoming crypto stays in treasury or routes automatically to a Euro off-ramp vault, and generates QR checkout invoices tied directly to SKU cashback campaigns.
+> And here's the crypto side. It's live at nofalta.com/cryptopay. A venue brings in its POS inventory, and picks whether the payment stays in USDC, or goes straight to a euro off-ramp. Then it creates a QR invoice, tied to a specific SKU cashback campaign.
 
-### [00:54 – 01:16] 04 / 06 • SMART CONTRACT — NoFaltaPayEVM.sol — Single-Transaction Atomic USDC Settlement
+### [01:01 – 01:21] 04 / 06 • Smart contract: NoFaltaPayEVM.sol
 
-> Under the hood, NoFaltaPayEVM.sol executes atomic settlement in a single transaction. When a customer calls payInvoice in USDC, one hundred percent of the invoice routes to the merchant or their configured fiat off-ramp treasury, while supplier-funded USDC cashback streams straight back to the customer, with a graceful balance cap so checkout never reverts.
+> Under the hood, there's a Solidity contract called NoFalta Pay EVM. When a customer pays an invoice in USDC, the full amount goes to the merchant, or to their off-ramp treasury. And in that same transaction, the customer gets cashback from the supplier's pool. If the pool's running low, we just pay out whatever's left, so the checkout never fails.
 
-### [01:16 – 01:33] 05 / 06 • VERIFIED TESTS — Automated Hardhat Test Suite — 10 / 10 Passing
+### [01:21 – 01:38] 05 / 06 • Verified tests: 10 / 10 passing
 
-> Every critical path is verified by our open-source Hardhat test suite, with ten out of ten unit and edge-case tests passing—covering atomic payment and cashback, treasury routing, partial pool fallback, double-pay and expiry reverts, strict supplier pause controls, and multi-merchant SKU isolation.
+> We tested this properly. The open-source Hardhat suite has ten tests, and all ten pass. That covers the atomic payment and cashback, the treasury routing, and the partial pool fallback. It also checks double payments, expired invoices, who's allowed to pause a pool, and that merchants and SKUs stay separate.
 
-### [01:33 – 01:55] 06 / 06 • CIRCLE ARC ROADMAP — $18,000 USDC • 3 Milestones Over 10 Weeks ($6k / $6k / $6k)
+### [01:38 – 01:59] 06 / 06 • Circle Arc roadmap & grant ask
 
-> With this eighteen-thousand-dollar USDC grant over ten weeks, we will deploy NoFaltaPayEVM to Circle Arc Testnet in Milestone One, integrate Circle Programmable Wallets and Paymaster for gasless one-tap counter checkout in Milestone Two, and onboard our first hospitality pilot venues in Spain and Portugal in Milestone Three. Thank you for reviewing NoFalta Pay.
+> For the grant, we're asking for eighteen thousand USDC, over ten weeks, in three milestones. First, we deploy the contract to Circle Arc testnet. Then we add Circle Programmable Wallets and Paymaster, so checkout is gasless, and it's one tap. And last, we onboard our first hospitality pilots in Spain and Portugal. Thanks for taking a look.
 
 ---
 
-*Verified exact narration matching `NoFalta-Pay-Demo.mp4`. All technical claims, contract tests (10/10 passing), and live URLs are verifiable directly in this repository.*
+*Exact narration matching `NoFalta-Pay-Demo.mp4`. Timestamps mark where each scene's visual is on screen.*
