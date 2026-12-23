@@ -1,0 +1,19 @@
+{
+  "name": "nofalta-pay-evm",
+  "version": "1.0.0",
+  "description": "NoFalta Pay EVM/USDC POS Checkout & Supplier-Funded Atomic Cashback Smart Contracts (Circle Arc, Etherlink, Avalanche C-Chain)",
+  "license": "MIT",
+  "author": "Paulo Cesar Garcia Jr. <blinkenstephanie@gmail.com>",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.17"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  }
+}
